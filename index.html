@@ -3,13 +3,77 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ma page</title>
+  <meta name="theme-color" content="#f3f5ef">
+  <title>Camille Durand — Design graphique</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <main>
-    <h1>Ma page</h1>
-    <p>Cette page est vide pour l'instant. Demandez à Copilot de la construire avec vous.</p>
+  <main class="portfolio">
+    <header class="topbar">
+      <a class="monogram" href="#accueil" aria-label="Camille Durand, accueil">CD</a>
+      <p>Portfolio <span aria-hidden="true">/</span> Design graphique</p>
+      <p class="location">Paris, France</p>
+    </header>
+
+    <section class="intro" id="accueil" aria-labelledby="name">
+      <p class="eyebrow">Étudiante en design graphique <span>—</span> 3e année</p>
+      <h1 id="name">Camille<br><span>Durand.</span></h1>
+      <div class="intro-bottom">
+        <p class="description">Je transforme les idées en identités visuelles claires, sensibles et mémorables.</p>
+        <button class="projects-toggle" type="button" aria-expanded="false" aria-controls="projects">
+          <span>Découvrir mes projets</span>
+          <span class="button-icon" aria-hidden="true">↘</span>
+        </button>
+      </div>
+      <span class="side-note" aria-hidden="true">Curieuse par nature<br>Précise par passion</span>
+    </section>
+
+    <section class="projects" id="projects" aria-labelledby="projects-title" hidden>
+      <div class="section-heading">
+        <h2 id="projects-title">Projets choisis</h2>
+        <p>2024 — 2026 <span aria-hidden="true">·</span> 03 travaux</p>
+      </div>
+      <div class="project-grid">
+        <article class="project project--herbier">
+          <div class="project-art art-herbier" aria-hidden="true">
+            <span class="art-label">HERBIER<br>URBAIN</span>
+            <span class="art-stem">✳</span>
+            <span class="art-number">01</span>
+          </div>
+          <div class="project-caption">
+            <div><h3>Herbier urbain</h3><p>Identité visuelle · Édition</p></div>
+            <span class="project-year">2026</span>
+          </div>
+        </article>
+        <article class="project project--onde">
+          <div class="project-art art-onde" aria-hidden="true">
+            <span class="art-word">ONDE</span>
+            <span class="art-circle"></span>
+            <span class="art-number">02</span>
+          </div>
+          <div class="project-caption">
+            <div><h3>Onde sonore</h3><p>Direction artistique · Affiche</p></div>
+            <span class="project-year">2025</span>
+          </div>
+        </article>
+        <article class="project project--commun">
+          <div class="project-art art-commun" aria-hidden="true">
+            <span class="art-label">FAIRE<br>COMMUN</span>
+            <span class="art-shape"></span>
+            <span class="art-number">03</span>
+          </div>
+          <div class="project-caption">
+            <div><h3>Faire commun</h3><p>Design éditorial · Livre</p></div>
+            <span class="project-year">2025</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>© Camille Durand, 2026</span>
+      <a href="mailto:bonjour@camilledurand.fr">Me contacter <span aria-hidden="true">↗</span></a>
+    </footer>
   </main>
   <script src="js/main.js"></script>
 </body>
